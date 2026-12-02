@@ -797,6 +797,25 @@ class M_master extends CI_Model{
 		return $result;
 	}
   
+  
+	function m_pegawai($jenis, $status){
+		$data = array(
+			'id_peg' => $_POST["id_peg"],
+			'nm_peg' => $_POST["nm_peg"],
+			'nip' 	 => $_POST["nip"],
+			'jabatan' 	 => $_POST["jabatan"],
+		);
+
+		if($status == "insert"){
+			$result = $this->db->insert($jenis, $data);
+		}else{
+			$this->db->where("id_peg", $_POST["id_peg"]);
+			$result = $this->db->update($jenis, $data);
+		}
+
+		return $result;
+	}
+  
 
     function  get_romawi($bln){
 		switch  ($bln){

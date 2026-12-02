@@ -77,6 +77,7 @@ $route['qNufEbBtB323GeC']   = 'Master/List_terdakwa';
 $route['Yir1Zm50uNRwhkY']   = 'Rekapan/Jurum';
 $route['K2NSKk3jfgoAlPZ']   = 'Master/Checklist';
 $route['ZKAgkEbMHrNHerG']   = 'Tutorial/List';
+$route['Vc8ZonOJpaFlV3PB']  = 'Bookmark/List';
 $route['ukGfQtmXfMQejYK']   = 'Jobdesk/List';
 $route['Nkhx8TAKa3cQYPk2']  = 'Belajar/List';
 $route['L5oBEbhkGZOH2tbL']  = 'Lain/Perkara_bht';
@@ -84,5 +85,6 @@ $route['fDy3CxliLV4PDJT4']  = 'Lain/Label_box';
 $route['tDITOEx5VmvCmceV']  = 'Sop_hukum/List';
 $route['rwEIAF58djQToWK1']  = 'Sop_pidana/List';
 $route['qBcu5okGUu96BbYn']  = 'Sop_perdata/List';
+$route['z0NGugRQurve3lrh']  = 'Buku_ii/List';
 // $route['K2NSKk3jfgoAlPZ'] = 'Master/Checklist';
 

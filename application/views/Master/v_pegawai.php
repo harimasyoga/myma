@@ -212,7 +212,7 @@
 				type: "POST",
 				data: ({
 					id,
-					jenis: 'm_sales',
+					jenis: 'm_pegawai',
 					field: 'id_peg'
 				}),
 				success: function(data) {
